@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopMate - Modern E-commerce Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><a href="#">ShopMate</a></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="search-cart">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products..." aria-label="Search products">
+                    <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                    <div class="mini-cart">
+                        <p>Your cart is empty</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to ShopMate</h1>
+                <p>Discover the latest trends in electronics, apparel, and accessories.</p>
+                <a href="#products" class="btn">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+            <h2>Our Products</h2>
+            <div class="filters">
+                <button class="filter-btn" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="electronics">Electronics</button>
+                <button class="filter-btn" data-filter="apparel">Apparel</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+            <div class="carousel-container">
+                <button id="prev" class="carousel-btn">&#10094;</button>
+                <div class="product-grid">
+                    <!-- Electronics -->
+                    <div class="product-card electronics">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop"
+                            alt="Smartphone">
+                        <h3>Smartphone</h3>
+                        <p>$299</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card electronics">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop"
+                            alt="Laptop">
+                        <h3>Laptop</h3>
+                        <p>$799</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                    <!-- Apparel -->
+                    <div class="product-card apparel">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&h=400&fit=crop"
+                            alt="T-shirt">
+                        <h3>T-shirt</h3>
+                        <p>$19</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card apparel">
+                        <img src="https://images.unsplash.com/photo-1637437757614-6491c8e915b5?fm=jpg&q=60&w=400&h=400&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3BvcnQlMjBzaG9lc3xlbnwwfHwwfHx8MA%3D%3D
+"
+                            alt="Shoes">
+                        <h3>Running Shoes</h3>
+                        <p>$59</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                    <!-- Accessories -->
+                    <div class="product-card accessories">
+                        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=400&h=400&fit=crop"
+                            alt="Watch">
+                        <h3>Wrist Watch</h3>
+                        <p>$129</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card accessories">
+                        <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?fm=jpg&q=60&w=400&h=400&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c3VuZ2xhc3Nlc3xlbnwwfHwwfHx8MA%3D%3D"
+                            alt="Sunglasses">
+                        <h3>Sunglasses</h3>
+                        <p>$39</p>
+                        <button class="add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <button id="next" class="carousel-btn">&#10095;</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Behind Ryan International School, Ghaziabad</p>
+                <p>Email: eakaXXXXX@gmail.com</p>
+                <p>Phone: +91 XXXXXXXXXX</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://Twitter.com" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/eakansh-c-8a187a30a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                <div id="toast" class="toast">Newsletter subscribed! Thanks for reaching us!</div>
+                <form id="newsletter-suscription">
+                    <input type="email" placeholder="Enter your email" aria-label="Email Address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShopMate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
